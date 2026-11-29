@@ -1,0 +1,6 @@
+{
+	"spell.core.slayer.description.advanced" : "{Slayer - Advanced level}\n\nThe {selected allied stack} deals {40% more damage} to {level 7 and higher creatures}. {The effect stacks with repeated casts}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking.",
+	"spell.core.slayer.description.basic" : "{Slayer - Basic level}\n\nThe {selected allied stack} deals {40% more damage} to {level 7 and higher creatures}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking.",
+	"spell.core.slayer.description.expert" : "{Slayer - Expert level}\n\n{All allied stacks} deal {40% more damage} to {level 7 and higher creatures}. {The effect stacks with repeated casts}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking.",
+	"spell.core.slayer.description.none" : "{Slayer}\n\nIncreases the {Attack skill} of the {selected allied stack} when fighting {Dragons, Behemoths and Hydras}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
+}

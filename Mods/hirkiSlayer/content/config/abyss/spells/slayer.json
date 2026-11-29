@@ -1,107 +1,107 @@
 {
-  "core:slayer": {
-    "levels": {
-      "base": {
-        "battleEffects#override": {}
-      },
-      "none": {
-        "battleEffects#override": {
-          "slayer": {
-            "type": "abyss-town:childOfTheLight",
-            "bonus": {
-              "slayer": {
-                "type": "SLAYER",
-                "val": 8,
-                "addInfo": 0,
-                "duration": "N_TURNS"
-              }
-            },
-            "childBonus": {
-              "slayer": {
-                "type": "SLAYER",
-                "val": 8,
-                "duration": "N_TURNS",
-                "addInfo": 3
-              }
-            }
-          }
-        },
-        "description": "{Slayer}\n\nIncreases the {Attack skill} of the {selected allied stack} when fighting {Dragons, Behemoths and Hydras}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
-      },
-      "basic": {
-        "battleEffects#override": {
-          "slayer": {
-            "type": "abyss-town:childOfTheLight",
-            "bonus": {
-              "slayer": {
-                "type": "HATES_TRAIT",
-                "subtype": "KING",
-                "val": 40,
-                "duration": "N_TURNS"
-              }
-            },
-            "childBonus": {
-              "slayer": {
-                "type": "SLAYER",
-                "val": 8,
-                "duration": "N_TURNS",
-                "addInfo": 3
-              }
-            }
-          }
-        },
-        "description": "{Slayer - Basic level}\n\nThe {selected allied stack} deals {40% more damage} to {level 7 and higher creatures}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
-      },
-      "advanced": {
-        "battleEffects#override": {
-          "timedCumulative": {
-            "type": "abyss-town:childOfTheLight",
-            "cumulative": true,
-            "bonus": {
-              "hatesKing": {
-                "type": "HATES_TRAIT",
-                "subtype": "KING",
-                "val": 40,
-                "duration": "N_TURNS"
-              }
-            },
-            "childBonus": {
-              "slayer": {
-                "type": "SLAYER",
-                "val": 8,
-                "duration": "N_TURNS",
-                "addInfo": 3
-              }
-            }
-          }
-        },
-        "description": "{Slayer - Advanced level}\n\nThe {selected allied stack} deals {40% more damage} to {level 7 and higher creatures}. {The effect stacks with repeated casts}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
-      },
-      "expert": {
-        "battleEffects#override": {
-          "timedCumulative": {
-            "type": "abyss-town:childOfTheLight",
-            "cumulative": true,
-            "bonus": {
-              "hatesKing": {
-                "type": "HATES_TRAIT",
-                "subtype": "KING",
-                "val": 40,
-                "duration": "N_TURNS"
-              }
-            },
-            "childBonus": {
-              "slayer": {
-                "type": "SLAYER",
-                "val": 8,
-                "duration": "N_TURNS",
-                "addInfo": 3
-              }
-            }
-          }
-        },
-        "description": "{Slayer - Expert level}\n\n{All allied stacks} deal {40% more damage} to {level 7 and higher creatures}. {The effect stacks with repeated casts}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
-      }
-    }
-  }
+	"core:slayer" : {
+		"levels" : {
+			"base" : {
+				"battleEffects#override" : {}
+			},
+			"none" : {
+				"battleEffects#override" : {
+					"slayer" : {
+						"type" : "abyss-town:childOfTheLight",
+						"bonus" : {
+							"slayer" : {
+								"type" : "SLAYER",
+								"val" : 8,
+								"addInfo" : 0,
+								"duration" : "N_TURNS"
+							}
+						},
+						"childBonus" : {
+							"slayer" : {
+								"type" : "SLAYER",
+								"val" : 8,
+								"duration" : "N_TURNS",
+								"addInfo" : 3
+							}
+						}
+					}
+				},
+				"description" : "{Slayer}\n\nIncreases the {Attack skill} of the {selected allied stack} when fighting {Dragons, Behemoths and Hydras}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
+			},
+			"basic" : {
+				"battleEffects#override" : {
+					"slayer" : {
+						"type" : "abyss-town:childOfTheLight",
+						"bonus" : {
+							"slayer" : {
+								"type" : "HATES_TRAIT",
+								"subtype" : "KING",
+								"val" : 40,
+								"duration" : "N_TURNS"
+							}
+						},
+						"childBonus" : {
+							"slayer" : {
+								"type" : "SLAYER",
+								"val" : 8,
+								"duration" : "N_TURNS",
+								"addInfo" : 3
+							}
+						}
+					}
+				},
+				"description" : "{Slayer - Basic level}\n\nThe {selected allied stack} deals {40% more damage} to {level 7 and higher creatures}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
+			},
+			"advanced" : {
+				"battleEffects#override" : {
+					"timedCumulative" : {
+						"type" : "abyss-town:childOfTheLight",
+						"cumulative" : true,
+						"bonus" : {
+							"hatesKing" : {
+								"type" : "HATES_TRAIT",
+								"subtype" : "KING",
+								"val" : 40,
+								"duration" : "N_TURNS"
+							}
+						},
+						"childBonus" : {
+							"slayer" : {
+								"type" : "SLAYER",
+								"val" : 8,
+								"duration" : "N_TURNS",
+								"addInfo" : 3
+							}
+						}
+					}
+				},
+				"description" : "{Slayer - Advanced level}\n\nThe {selected allied stack} deals {40% more damage} to {level 7 and higher creatures}. {The effect stacks with repeated casts}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
+			},
+			"expert" : {
+				"battleEffects#override" : {
+					"timedCumulative" : {
+						"type" : "abyss-town:childOfTheLight",
+						"cumulative" : true,
+						"bonus" : {
+							"hatesKing" : {
+								"type" : "HATES_TRAIT",
+								"subtype" : "KING",
+								"val" : 40,
+								"duration" : "N_TURNS"
+							}
+						},
+						"childBonus" : {
+							"slayer" : {
+								"type" : "SLAYER",
+								"val" : 8,
+								"duration" : "N_TURNS",
+								"addInfo" : 3
+							}
+						}
+					}
+				},
+				"description" : "{Slayer - Expert level}\n\n{All allied stacks} deal {40% more damage} to {level 7 and higher creatures}. {The effect stacks with repeated casts}.\n\n{Child of the Light:} Allied Yuan-Ti Warriors receive the classic +8 Attack bonus against all creatures eligible for Expert Slayer, without stacking."
+			}
+		}
+	}
 }

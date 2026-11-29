@@ -268,6 +268,8 @@
 	"mod.bonuses icons.description" : "Additional icons for creatures abilities.",
 	"mod.changed banks.name" : "Changed Banks",
 	"mod.changed banks.description" : "Submod replaces some Abyss creatures in shipwrecks and derilicts ships",
+	"mod.hirkislayer.name" : "Hirki Slayer compatibility",
+	"mod.hirkislayer.description" : "Preserves classic non-stacking Expert Slayer for Yuan-Ti Warriors while keeping Hirki Slayer for other units. Automatically enabled when the Hirki Slayer submod is active.",
 	"mod.new battle music.name" : "New Battle Music",
 	"mod.new battle music.description" : "Changes four battle compositions"
 }

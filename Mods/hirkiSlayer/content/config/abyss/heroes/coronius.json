@@ -1,99 +1,99 @@
 {
-  "core:coronius": {
-    "specialty": {
-      "bonuses": {
-        "coroniusSlayerHatesKingLevel12": {
-          "limiters": [
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusSourceID": "spell.slayer",
-              "bonusSourceType": "SPELL_EFFECT"
-            },
-            {
-              "type": "CREATURE_LEVEL_LIMITER",
-              "maxlevel": 3
-            },
-            [
-              "noneOf",
-              {
-                "type": "CREATURE_TYPE_LIMITER",
-                "creature": "abyss-town:abyssYuanTiLeader",
-                "includeUpgrades": false
-              }
-            ]
-          ]
-        },
-        "coroniusSlayerHatesKingLevel34": {
-          "limiters": [
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusSourceID": "spell.slayer",
-              "bonusSourceType": "SPELL_EFFECT"
-            },
-            {
-              "type": "CREATURE_LEVEL_LIMITER",
-              "minLevel": 3,
-              "maxlevel": 5
-            },
-            [
-              "noneOf",
-              {
-                "type": "CREATURE_TYPE_LIMITER",
-                "creature": "abyss-town:abyssYuanTiLeader",
-                "includeUpgrades": false
-              }
-            ]
-          ]
-        },
-        "coroniusSlayerHatesKingLevel56": {
-          "limiters": [
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusSourceID": "spell.slayer",
-              "bonusSourceType": "SPELL_EFFECT"
-            },
-            {
-              "type": "CREATURE_LEVEL_LIMITER",
-              "minLevel": 5,
-              "maxlevel": 7
-            },
-            [
-              "noneOf",
-              {
-                "type": "CREATURE_TYPE_LIMITER",
-                "creature": "abyss-town:abyssYuanTiLeader",
-                "includeUpgrades": false
-              }
-            ]
-          ]
-        },
-        "slayer": {
-          "limiters": [
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusSourceID": "spell.slayer",
-              "bonusSourceType": "SPELL_EFFECT"
-            },
-            {
-              "type": "CREATURE_LEVEL_LIMITER",
-              "minLevel": 7
-            },
-            [
-              "noneOf",
-              {
-                "type": "CREATURE_TYPE_LIMITER",
-                "creature": "abyss-town:abyssYuanTiLeader",
-                "includeUpgrades": false
-              }
-            ]
-          ]
-        }
-      }
-    },
-    "texts": {
-      "specialty": {
-        "description": "Allows casting the {Slayer} spell with increased effect:\n{+20} for {level 1–2 creatures};\n{+16} for {level 3–4 creatures};\n{+12} for {level 5–6 creatures};\n{+8} for {level 7 creatures}.\n\nYuan-Ti Warriors instead receive only the fixed Child of the Light Slayer effect."
-      }
-    }
-  }
+	"core:coronius" : {
+		"specialty" : {
+			"bonuses" : {
+				"coroniusSlayerHatesKingLevel12" : {
+					"limiters" : [
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceID" : "spell.slayer",
+							"bonusSourceType" : "SPELL_EFFECT"
+						},
+						{
+							"type" : "CREATURE_LEVEL_LIMITER",
+							"maxlevel" : 3
+						},
+						[
+							"noneOf",
+							{
+								"type" : "CREATURE_TYPE_LIMITER",
+								"creature" : "abyss-town:abyssYuanTiLeader",
+								"includeUpgrades" : false
+							}
+						]
+					]
+				},
+				"coroniusSlayerHatesKingLevel34" : {
+					"limiters" : [
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceID" : "spell.slayer",
+							"bonusSourceType" : "SPELL_EFFECT"
+						},
+						{
+							"type" : "CREATURE_LEVEL_LIMITER",
+							"minLevel" : 3,
+							"maxlevel" : 5
+						},
+						[
+							"noneOf",
+							{
+								"type" : "CREATURE_TYPE_LIMITER",
+								"creature" : "abyss-town:abyssYuanTiLeader",
+								"includeUpgrades" : false
+							}
+						]
+					]
+				},
+				"coroniusSlayerHatesKingLevel56" : {
+					"limiters" : [
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceID" : "spell.slayer",
+							"bonusSourceType" : "SPELL_EFFECT"
+						},
+						{
+							"type" : "CREATURE_LEVEL_LIMITER",
+							"minLevel" : 5,
+							"maxlevel" : 7
+						},
+						[
+							"noneOf",
+							{
+								"type" : "CREATURE_TYPE_LIMITER",
+								"creature" : "abyss-town:abyssYuanTiLeader",
+								"includeUpgrades" : false
+							}
+						]
+					]
+				},
+				"slayer" : {
+					"limiters" : [
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceID" : "spell.slayer",
+							"bonusSourceType" : "SPELL_EFFECT"
+						},
+						{
+							"type" : "CREATURE_LEVEL_LIMITER",
+							"minLevel" : 7
+						},
+						[
+							"noneOf",
+							{
+								"type" : "CREATURE_TYPE_LIMITER",
+								"creature" : "abyss-town:abyssYuanTiLeader",
+								"includeUpgrades" : false
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Allows casting the {Slayer} spell with increased effect:\n{+20} for {level 1–2 creatures};\n{+16} for {level 3–4 creatures};\n{+12} for {level 5–6 creatures};\n{+8} for {level 7 creatures}.\n\nYuan-Ti Warriors instead receive only the fixed Child of the Light Slayer effect."
+			}
+		}
+	}
 }

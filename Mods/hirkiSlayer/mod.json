@@ -1,27 +1,27 @@
 {
-  "name": "Hirki Slayer compatibility",
-  "description": "Preserves classic non-stacking Expert Slayer for Yuan-Ti Warriors while keeping Hirki Slayer for other units. Automatically enabled when the Hirki Slayer submod is active.",
-  "author": "Abyss town contributors; Hirki Slayer reference by bew_; compatibility adaptation assisted by ChatGPT",
-  "version": "1.0.0",
-  "modType": "Compatibility",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "depends": [
-    "hirki-plus-patch.spells.slayer"
-  ],
-  "keepDisabled": true,
-  "spells": [
-    "config/abyss/spells/slayer.json"
-  ],
-  "polish": {
-    "name": "Kompatybilność z Pogromcą Hirki",
-    "description": "Zachowuje klasyczny, niekumulujący się mistrzowski efekt Pogromcy u Wojowników Yuan-Ti, a u pozostałych jednostek pozostawia mechanikę Hirki. Włącza się automatycznie wraz z modułem Pogromcy Hirki.",
-    "translations": [
-      "translation/polish.json"
-    ]
-  },
-  "heroes": [
-    "config/abyss/heroes/coronius.json"
-  ]
+	"name" : "Hirki Slayer compatibility",
+	"description" : "Preserves classic non-stacking Expert Slayer for Yuan-Ti Warriors while keeping Hirki Slayer for other units. Automatically enabled when the Hirki Slayer submod is active.",
+	"author" : "Abyss town contributors; Hirki Slayer reference by bew_; compatibility adaptation assisted by ChatGPT",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"hirki-plus-patch.spells.slayer"
+	],
+	"keepDisabled" : true,
+	"spells" : [
+		"config/abyss/spells/slayer.json"
+	],
+	"polish" : {
+		"name" : "Kompatybilność z Pogromcą Hirki",
+		"description" : "Zachowuje klasyczny, niekumulujący się mistrzowski efekt Pogromcy u Wojowników Yuan-Ti, a u pozostałych jednostek pozostawia mechanikę Hirki. Włącza się automatycznie wraz z modułem Pogromcy Hirki.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"heroes" : [
+		"config/abyss/heroes/coronius.json"
+	]
 }

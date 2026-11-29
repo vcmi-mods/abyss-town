@@ -1,339 +1,339 @@
 {
-    "core:bless": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "bless": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "always_maximum_damage": {
-                                "type": "ALWAYS_MAXIMUM_DAMAGE",
-                                "val": 1,
-                                "duration": "N_TURNS",
-                                "valueType": "AT_LEAST"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:protectWater": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "protectWater": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "spell_damage_reduction_water": {
-                                "type": "SPELL_DAMAGE_REDUCTION",
-                                "val": 50,
-                                "duration": "N_TURNS",
-                                "subtype": "water"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:protectAir": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "protectAir": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "spell_damage_reduction_air": {
-                                "type": "SPELL_DAMAGE_REDUCTION",
-                                "val": 50,
-                                "duration": "N_TURNS",
-                                "subtype": "air"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:protectFire": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "protectFire": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "spell_damage_reduction_fire": {
-                                "type": "SPELL_DAMAGE_REDUCTION",
-                                "val": 50,
-                                "duration": "N_TURNS",
-                                "subtype": "fire"
-                            }
-                        }
-                    }
-                }
-            },
-            "advanced": {
-                "battleEffects": {
-                    "protectFire": {
-                        "type": "abyss-town:childOfTheLight"
-                    }
-                }
-            }
-        }
-    },
-    "core:protectEarth": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "protectEarth": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "spell_damage_reduction_earth": {
-                                "type": "SPELL_DAMAGE_REDUCTION",
-                                "val": 50,
-                                "duration": "N_TURNS",
-                                "subtype": "earth"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:prayer": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "prayer": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "primary_skill_attack": {
-                                "type": "PRIMARY_SKILL",
-                                "val": 4,
-                                "duration": "N_TURNS",
-                                "subtype": "attack"
-                            },
-                            "primary_skill_defence": {
-                                "type": "PRIMARY_SKILL",
-                                "val": 4,
-                                "duration": "N_TURNS",
-                                "subtype": "defence"
-                            },
-                            "stacks_speed": {
-                                "type": "STACKS_SPEED",
-                                "val": 4,
-                                "duration": "N_TURNS"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:mirth": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "mirth": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "morale": {
-                                "type": "MORALE",
-                                "val": 2,
-                                "duration": "N_TURNS"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:shield": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "shield": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "general_damage_reduction_damageTypeMelee": {
-                                "type": "GENERAL_DAMAGE_REDUCTION",
-                                "val": 30,
-                                "duration": "N_TURNS",
-                                "subtype": "damageTypeMelee"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:airShield": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "airShield": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "general_damage_reduction_damageTypeRanged": {
-                                "type": "GENERAL_DAMAGE_REDUCTION",
-                                "val": 50,
-                                "duration": "N_TURNS",
-                                "subtype": "damageTypeRanged"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:fireShield": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "fireShield": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "combat_event_trigger_fireShield": {
-                                "type": "COMBAT_EVENT_TRIGGER",
-                                "val": 40,
-                                "duration": "N_TURNS",
-                                "subtype": "fireShield"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:magicMirror": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "magicMirror": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "magic_mirror": {
-                                "type": "MAGIC_MIRROR",
-                                "val": 40,
-                                "duration": "N_TURNS",
-                                "valueType": "AT_LEAST"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:bloodlust": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "bloodlust": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "primary_skill_attack": {
-                                "type": "PRIMARY_SKILL",
-                                "val": 6,
-                                "duration": "N_TURNS",
-                                "subtype": "attack"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:stoneSkin": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "stoneSkin": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "primary_skill_defence": {
-                                "type": "PRIMARY_SKILL",
-                                "val": 6,
-                                "duration": "N_TURNS",
-                                "subtype": "defence"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:fortune": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "fortune": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "luck": {
-                                "type": "LUCK",
-                                "val": 2,
-                                "duration": "N_TURNS"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:haste": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "haste": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "stacks_speed": {
-                                "type": "STACKS_SPEED",
-                                "val": 5,
-                                "duration": "N_TURNS"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:slayer": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "slayer": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "slayer": {
-                                "type": "SLAYER",
-                                "val": 8,
-                                "duration": "N_TURNS",
-                                "addInfo": 3
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    },
-    "core:counterstrike": {
-        "levels": {
-            "base": {
-                "battleEffects": {
-                    "counterstrike": {
-                        "type": "abyss-town:childOfTheLight",
-                        "childBonus": {
-                            "additional_retaliation": {
-                                "type": "ADDITIONAL_RETALIATION",
-                                "val": 2,
-                                "duration": "N_TURNS"
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
+	"core:bless" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"bless" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"always_maximum_damage" : {
+								"type" : "ALWAYS_MAXIMUM_DAMAGE",
+								"val" : 1,
+								"duration" : "N_TURNS",
+								"valueType" : "AT_LEAST"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:protectWater" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"protectWater" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"spell_damage_reduction_water" : {
+								"type" : "SPELL_DAMAGE_REDUCTION",
+								"val" : 50,
+								"duration" : "N_TURNS",
+								"subtype" : "water"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:protectAir" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"protectAir" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"spell_damage_reduction_air" : {
+								"type" : "SPELL_DAMAGE_REDUCTION",
+								"val" : 50,
+								"duration" : "N_TURNS",
+								"subtype" : "air"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:protectFire" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"protectFire" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"spell_damage_reduction_fire" : {
+								"type" : "SPELL_DAMAGE_REDUCTION",
+								"val" : 50,
+								"duration" : "N_TURNS",
+								"subtype" : "fire"
+							}
+						}
+					}
+				}
+			},
+			"advanced" : {
+				"battleEffects" : {
+					"protectFire" : {
+						"type" : "abyss-town:childOfTheLight"
+					}
+				}
+			}
+		}
+	},
+	"core:protectEarth" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"protectEarth" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"spell_damage_reduction_earth" : {
+								"type" : "SPELL_DAMAGE_REDUCTION",
+								"val" : 50,
+								"duration" : "N_TURNS",
+								"subtype" : "earth"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:prayer" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"prayer" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"primary_skill_attack" : {
+								"type" : "PRIMARY_SKILL",
+								"val" : 4,
+								"duration" : "N_TURNS",
+								"subtype" : "attack"
+							},
+							"primary_skill_defence" : {
+								"type" : "PRIMARY_SKILL",
+								"val" : 4,
+								"duration" : "N_TURNS",
+								"subtype" : "defence"
+							},
+							"stacks_speed" : {
+								"type" : "STACKS_SPEED",
+								"val" : 4,
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:mirth" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"mirth" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"morale" : {
+								"type" : "MORALE",
+								"val" : 2,
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:shield" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"shield" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"general_damage_reduction_damageTypeMelee" : {
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"val" : 30,
+								"duration" : "N_TURNS",
+								"subtype" : "damageTypeMelee"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:airShield" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"airShield" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"general_damage_reduction_damageTypeRanged" : {
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"val" : 50,
+								"duration" : "N_TURNS",
+								"subtype" : "damageTypeRanged"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:fireShield" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"fireShield" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"combat_event_trigger_fireShield" : {
+								"type" : "COMBAT_EVENT_TRIGGER",
+								"val" : 40,
+								"duration" : "N_TURNS",
+								"subtype" : "fireShield"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:magicMirror" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"magicMirror" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"magic_mirror" : {
+								"type" : "MAGIC_MIRROR",
+								"val" : 40,
+								"duration" : "N_TURNS",
+								"valueType" : "AT_LEAST"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:bloodlust" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"bloodlust" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"primary_skill_attack" : {
+								"type" : "PRIMARY_SKILL",
+								"val" : 6,
+								"duration" : "N_TURNS",
+								"subtype" : "attack"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:stoneSkin" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"stoneSkin" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"primary_skill_defence" : {
+								"type" : "PRIMARY_SKILL",
+								"val" : 6,
+								"duration" : "N_TURNS",
+								"subtype" : "defence"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:fortune" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"fortune" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"luck" : {
+								"type" : "LUCK",
+								"val" : 2,
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:haste" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"haste" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"stacks_speed" : {
+								"type" : "STACKS_SPEED",
+								"val" : 5,
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:slayer" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"slayer" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"slayer" : {
+								"type" : "SLAYER",
+								"val" : 8,
+								"duration" : "N_TURNS",
+								"addInfo" : 3
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:counterstrike" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"counterstrike" : {
+						"type" : "abyss-town:childOfTheLight",
+						"childBonus" : {
+							"additional_retaliation" : {
+								"type" : "ADDITIONAL_RETALIATION",
+								"val" : 2,
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
 }

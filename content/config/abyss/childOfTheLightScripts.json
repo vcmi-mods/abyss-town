@@ -1,0 +1,44 @@
+{
+    "childOfTheLight": {
+        "implements": "spellEffect",
+        "script": "spells/childOfTheLight",
+        "patches": [],
+        "stringRegistrations": [
+            "battleLogSingular",
+            "battleLogPlural"
+        ],
+        "schema": {
+            "properties": {
+                "type": {},
+                "indirect": {},
+                "optional": {},
+                "ignoreImmunity": {
+                    "type": "boolean"
+                },
+                "chainLength": {
+                    "type": "number"
+                },
+                "cumulative": {
+                    "type": "boolean"
+                },
+                "battleLogSingular": {
+                    "type": "string"
+                },
+                "battleLogPlural": {
+                    "type": "string"
+                },
+                "bonus": {
+                    "additionalProperties": {
+                        "$ref": "bonusInstance.json"
+                    }
+                },
+                "childBonus": {
+                    "additionalProperties": {
+                        "$ref": "bonusInstance.json"
+                    }
+                }
+            },
+            "additionalProperties": false
+        }
+    }
+}
